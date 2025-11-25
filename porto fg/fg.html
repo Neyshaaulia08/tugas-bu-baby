@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brown Aesthetic Photographer</title>
+    <link rel="stylesheet" href="fg.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header id="navbar" class="navbar">
+    <div class="logo">BrownLens</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimony">Testimony</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-content reveal fade-up">
+        <h1>NeyyKlikk Photography</h1>
+        <p>Warm • Natural • Earthy • Storytelling</p>
+        <button class="ripple" onclick="scrollToSection('portfolio')">View Portfolio</button>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="portfolio">
+    <h2 class="reveal fade-up">Portfolio</h2>
+
+     <!-- Area Foto Profil -->
+                <div class="flex-shrink-0">
+                    <!-- Placeholder untuk Foto, ganti dengan URL gambar Anda sendiri -->
+                    <img 
+                        src="WhatsApp Image 2025-11-24 at 21.46.14.jpeg" 
+                        alt="Foto Profil" 
+                        class="w-40 h-40 object-cover rounded-full border-4 border-gray-900 shadow-xl"
+                        onerror="this.onerror=null; this.src='https://placehold.co/160x160/333333/ffffff?text=FOTO';"
+                    >
+                </div>
+
+     <!-- Informasi Utama -->
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl font-extrabold text-gray-900 mb-1 tracking-tight">
+                        Neysha Aulia Rahmania
+                    </h1>
+                    <p class="text-xl font-medium text-gray-600 mb-3">
+                        Pengembang Web | Desainer UI/UX | Photografer
+                    </p>
+                    
+                </div>
+
+    <div class="gallery reveal fade-up">
+        <img src="WhatsApp Image 2025-11-24 at 21.46.12.jpeg" onclick="openLightbox(this.src)">
+        <img src="WhatsApp Image 2025-11-24 at 21.46.13 (1).jpeg" onclick="openLightbox(this.src)">
+        <img src="WhatsApp Image 2025-11-24 at 21.46.13 (2).jpeg" onclick="openLightbox(this.src)">
+        <img src="WhatsApp Image 2025-11-24 at 21.46.13.jpeg" onclick="openLightbox(this.src)">
+        <img src="WhatsApp Image 2025-11-24 at 21.46.14.jpeg" onclick="openLightbox(this.src)">
+        
+    </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img">
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2 class="reveal fade-up">About Me</h2>
+   <p class="text-gray-700 max-w-prose leading-relaxed">
+                        Sebagai seorang multidisipliner yang bersemangat, saya, Neysha Aulia Rahmania, berdiri di persimpangan antara seni visual dan logika digital. Sejak tahun 2024, saya telah membangun keahlian yang unik, menggabungkan presisi teknis dari seorang Programmer dengan kepekaan estetika seorang Fotografer dan Desainer.
+
+Saya tidak hanya menulis kode; saya merangkai cerita visual. Melalui lensa kamera, saya menangkap momen yang berkesan, dan sebagai desainer, saya mengubahnya menjadi identitas merek yang kuat. Keahlian pemrograman saya memastikan bahwa visi kreatif tersebut dapat diimplementasikan menjadi solusi digital yang fungsional dan indah. Portofolio ini adalah bukti dari dedikasi saya untuk menciptakan karya yang tidak hanya efisien secara teknologi, tetapi juga memukau secara visual.
+                    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+    <h2 class="reveal fade-up">Layanan</h2>
+
+    <div class="service-container">
+        <div class="service-card reveal fade-left">
+            <h3>Portrait</h3>
+            <p>Warm lifestyle portraits.</p>
+            <span class="price">Rp 1.500.000</span>
+        </div>
+
+        <div class="service-card featured reveal fade-up">
+            <h3>Wedding</h3>
+            <p>Cinematic warm wedding photography.</p>
+            <span class="price">Rp 3.000.000</span>
+        </div>
+
+        <div class="service-card reveal fade-right">
+            <h3>Editorial</h3>
+            <p>Earthy brown magazine-style photos.</p>
+            <span class="price">Rp 3.000.000</span>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section id="testimony" class="testimony">
+    <h2 class="reveal fade-up">Testimoni</h2>
+
+    <div class="testimonial-box reveal fade-up">
+        <div class="testimonial active">“Tone coklatnya bikin foto jadi hangat banget.” <span>— Lina</span></div>
+        <div class="testimonial">“Fotografernya detail, hasilnya aesthetic dan natural.” <span>— Rio</span></div>
+        <div class="testimonial">“Foto wedding kami jadi soft dan romantis.” <span>— Mira & Jodi</span></div>
+    </div>
+
+    <div class="testimonial-nav reveal fade-up">
+        <button onclick="prevTestimonial()">‹</button>
+        <button onclick="nextTestimonial()">›</button>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2 class="reveal fade-up">Kontak</h2>
+
+    <form id="contactForm" class="reveal fade-up">
+        <input type="text" id="name" placeholder="Nama" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="message" placeholder="Pesan" required></textarea>
+        <button class="ripple" type="submit">Kirim Pesan</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 BrownLens Photography — All Rights Reserved
+</footer>
+
+<script src="fg.js"></script>
+</body>
+</html>
